@@ -9,3 +9,9 @@ jobs:
     runs-on: ubuntu-latest
 
     if: contains(github.event.pull_request.labels.*.name, 'stage')
+
+    steps:
+      - name: Confirm staging trigger
+        run: echo "Stage label detected. Staging workflow triggered."
+
+  
